@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Cursos</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    
+    <header>
+        <div class="logo">
+            <h1>Plataforma de Cursos</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#inscripcion">Inscripción</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section id="cursos" class="cursos">
+        <h2>Cursos Disponibles</h2>
+        <div class="curso-card">
+            <img src="fot.png" alt="Curso de Diseño Web">
+            <h3>Curso de Diseño Web</h3>
+            <p>Aprende a crear sitios web modernos y responsivos.</p>
+            <a href="#detalles" class="btn">Ver Detalles</a>
+        </div>
+        <div class="curso-card">
+            <img src="ca.jpg" alt="Curso de Fotografía">
+            <h3>Curso de Fotografía</h3>
+            <p>Desarrolla tus habilidades fotográficas con este curso avanzado.</p>
+            <a href="#detalles" class="btn">Ver Detalles</a>
+        </div>
+         <div class="curso-card">
+            <img src="fut.png" alt="Curso de Fotografía">
+            <h3>Curso de futbol</h3>
+            <p>Desarrolla tus habilidades fotográficas con este curso avanzado.</p>
+            <a href="#detalles" class="btn">Ver Detalles</a>
+        </div>
+        <div class="curso-card">
+            <img src="ni.jpg"Curso de Fotografía">
+            <h3>Curso de aplicaciones moviles</h3>
+            <p>Desarrolla tus habilidades fotográficas con este curso avanzado.</p>
+            <a href="#detalles" class="btn">Ver Detalles</a>
+        </div>
+    </section>
+
+    
+    <section id="detalles" class="detalles-curso">
+        <h2>Detalles del Curso</h2>
+        <div class="detalles">
+            <h3>Curso de Diseño Web</h3>
+            <p>Este curso te enseñará desde lo más básico hasta técnicas avanzadas para crear páginas web atractivas y funcionales.</p>
+            <ul>
+                <li>Duración: 6 semanas</li>
+                <li>Modalidad: Online</li>
+                <li>Precio: $99</li>
+            </ul>
+            <button class="btn">Inscribirse</button>
+        </div>
+    </section>
+
+    
+    <section id="inscripcion" class="inscripcion">
+        <h2>Formulario de Inscripción</h2>
+        <form action="#" method="POST">
+            <label for="nombre">Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="curso">Selecciona el Curso:</label>
+            <select id="curso" name="curso" required>
+                <option value="diseno">Diseño Web</option>
+                <option value="fotografia">Fotografía</option>
+            </select>
+
+            <button type="submit" class="btn">Inscribirse</button>
+        </form>
+    </section>
+
+    
+    <footer id="contacto">
+        <p>&copy; 2025 Plataforma de Cursos | Contacto: info@cursos.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

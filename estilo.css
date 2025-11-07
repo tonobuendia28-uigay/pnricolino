@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    padding: 20px;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0056b3;
+    padding: 10px 20px;
+    color: white;
+}
+
+header .logo h1 {
+    font-size: 24px;
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+
+.cursos {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.cursos h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.curso-card {
+    display: inline-block;
+    width: 45%;
+    margin: 10px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+}
+
+.curso-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.curso-card h3 {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.curso-card p {
+    font-size: 16px;
+    color: #666;
+}
+
+.curso-card .btn {
+    background-color: #0056b3;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.curso-card .btn:hover {
+    background-color: #004085;
+}
+
+
+.detalles-curso {
+    background-color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.detalles-curso h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.detalles-curso .detalles {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.detalles-curso ul {
+    list-style-type: none;
+    margin-top: 20px;
+}
+
+.detalles-curso button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.detalles-curso button:hover {
+    background-color: #218838;
+}
+
+
+.inscripcion {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.inscripcion form {
+    display: inline-block;
+    text-align: left;
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.inscripcion form input, .inscripcion form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.inscripcion form button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.inscripcion form button:hover {
+    background-color: #218838;
+}
+
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 50px;
+}
